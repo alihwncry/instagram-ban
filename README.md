@@ -1,5 +1,5 @@
 # alihwncry-report-tool
-<p align="center"><img src="logo5.png" width="250px" height="250px" alt="alihwncry Reporting Tool"></p>
+<p align="center"><img src="icon.png" width="250px" height="250px" alt="alihwncry Reporting Tool"></p>
 <h2 align="center">Telegram: <a href="https://t.me/rootx35">https://t.me/rootx35</a></h2>
 
 ## What is this? ❓
